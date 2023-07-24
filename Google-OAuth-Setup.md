@@ -26,9 +26,11 @@ Fill in the form as follows:
 
 1. **User Type**: `External`
 2. **App Information**
+
 	a. **App Name**: `CariSurau-Dev`
 	b. **User Support Email**: `<your email>`
 	c. **Developer contact information**: `<your_email>`
+
 3. **Scopes**: Just Save and Continue, no change
 4. **Test users**
 	a. Click `Add Users`
