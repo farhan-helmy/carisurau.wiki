@@ -26,18 +26,16 @@ Fill in the form as follows:
 
 1. **User Type**: `External`
 2. **App Information**
-
-	a. **App Name**: `CariSurau-Dev`
-	b. **User Support Email**: `<your email>`
-	c. **Developer contact information**: `<your_email>`
-
+	1. **App Name**: `CariSurau-Dev`
+	2. **User Support Email**: `<your email>`
+	3. **Developer contact information**: `<your_email>`
 3. **Scopes**: Just Save and Continue, no change
 4. **Test users**
-	a. Click `Add Users`
-	b. Fill in your `<email>`
-	c. Click "Add" first time
-	d. Click "Add" again for second time
-	e. Click "Save and Continue"
+	1. Click `Add Users`
+	2. Fill in your `<email>`
+	3. Click "Add" first time
+	4. Click "Add" again for second time
+	5. Click "Save and Continue"
 5. Finally, click **"Back to Dashboard"**
 
 ## 2. Configuring Credentials
@@ -46,10 +44,10 @@ Head over to this link: https://console.cloud.google.com/apis/credentials
 
 1. Click `+ Create Credentials`, choose `OAuth Client ID`
 2. Fill in the forms
-	a. **Application Type**: `Web Application`
-	b. **Name**: `CariSurau-Dev`
-	c. **Authorized Javascript URL**: `http://localhost:3000`
-	d. **Authorized redirect URL**: `http://localhost:3000/api/auth/callback/google`
+	1. **Application Type**: `Web Application`
+	2. **Name**: `CariSurau-Dev`
+	3. **Authorized Javascript URL**: `http://localhost:3000`
+	4. **Authorized redirect URL**: `http://localhost:3000/api/auth/callback/google`
 3. Finally, click **"Create"**
 
 For more info about the callback URL, we are using NextAuth Google. More info: https://next-auth.js.org/providers/google
